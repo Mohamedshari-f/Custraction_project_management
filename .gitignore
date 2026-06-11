@@ -1,0 +1,10 @@
+/vendor/
+composer.phar
+composer-setup.php
+.env
+/storage/logs/*.log
+/public/uploads/**/*
+!/public/uploads/documents/.gitkeep
+!/public/uploads/receipts/.gitkeep
+!/public/uploads/reports/.gitkeep
+!/public/uploads/avatars/.gitkeep
